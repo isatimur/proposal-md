@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "theme": "tech",
+  "paper": "letter",
+  "lang": "en-US",
+  "business": {
+    "name": "Nimbus Lane Labs",
+    "tagline": "Small team. Real software.",
+    "contact": "Sam Okoye",
+    "email": "sam@nimbuslane.example.com",
+    "phone": "(555) 010-0148",
+    "website": "nimbuslane.example.com"
+  },
+  "client": { "name": "Harbor Yoga Co-op", "contact": "Lena Ortiz", "email": "lena@harboryoga.example.com" },
+  "title": "A booking app for Harbor Yoga",
+  "reference": "NL-0092",
+  "date": "2026-12-02",
+  "validUntil": "2027-01-10",
+  "summary": "Harbor Yoga takes bookings by email and a shared spreadsheet. Teachers lose time, and students miss the last-minute spots.\n\nWe will build a booking app for your four studios. Students see the week's classes, book a place and get a reminder. Teachers see who is coming. You choose between a first release with the essentials and a larger one with payments and a waiting list.",
+  "goals": [
+    "Students book a class in under a minute.",
+    "Teachers see their class list on a phone.",
+    "The front desk stops using the spreadsheet."
+  ],
+  "scope": {
+    "in": [
+      "Class timetable for four studios",
+      "Student sign-in and booking",
+      "Email reminders",
+      "Teacher and front desk views",
+      "Hosting set-up and a handover session"
+    ],
+    "out": [
+      "Native iOS and Android apps",
+      "Migrating old booking history",
+      "Photography and written content"
+    ]
+  },
+  "deliverables": [
+    { "name": "Booking web app", "description": "Works on phones and laptops, no install needed." },
+    { "name": "Admin screens", "description": "For the front desk and for teachers." },
+    { "name": "Source code and notes", "description": "In a repository you own, with set-up notes." },
+    { "name": "Handover session", "description": "Two hours with your team, recorded." }
+  ],
+  "timeline": [
+    { "phase": "Plan and design", "duration": "Weeks 1 to 2", "description": "Screens and flows, reviewed with two teachers.", "milestone": "Design approved" },
+    { "phase": "Build, part one", "duration": "Weeks 3 to 5", "description": "Timetable, sign-in and booking." },
+    { "phase": "Build, part two", "duration": "Weeks 6 to 8", "description": "Reminders, admin screens and the options you chose.", "milestone": "Test version live" },
+    { "phase": "Test and launch", "duration": "Weeks 9 to 10", "description": "A trial with 20 students, fixes, launch and handover." }
+  ],
+  "pricing": {
+    "currency": "USD",
+    "options": [
+      {
+        "id": "essentials",
+        "name": "Essentials",
+        "summary": "Booking, reminders and the admin screens.",
+        "includes": ["Timetable and booking", "Email reminders", "Teacher and front desk views"],
+        "items": [
+          { "description": "Design and planning", "quantity": 8, "unit": "days", "unitPrice": 70000 },
+          { "description": "Build and testing", "quantity": 20, "unit": "days", "unitPrice": 70000 },
+          { "description": "Launch and handover", "quantity": 2, "unit": "days", "unitPrice": 70000 }
+        ]
+      },
+      {
+        "id": "plus",
+        "name": "Plus",
+        "summary": "Adds online payments and a waiting list.",
+        "recommended": true,
+        "includes": ["Timetable and booking", "Email reminders", "Teacher and front desk views", "Online payments", "Waiting list"],
+        "items": [
+          { "description": "Design and planning", "quantity": 8, "unit": "days", "unitPrice": 70000 },
+          { "description": "Build and testing", "quantity": 20, "unit": "days", "unitPrice": 70000 },
+          { "description": "Online payments", "quantity": 6, "unit": "days", "unitPrice": 70000 },
+          { "description": "Waiting list", "quantity": 3, "unit": "days", "unitPrice": 70000 },
+          { "description": "Launch and handover", "quantity": 2, "unit": "days", "unitPrice": 70000 }
+        ]
+      }
+    ],
+    "extras": [
+      { "id": "sms", "name": "Text message reminders", "description": "Set-up only. Message fees go to your provider.", "price": 280000 },
+      { "id": "care", "name": "Three months of fixes and support", "price": 420000 }
+    ],
+    "schedule": [
+      { "label": "Kick-off", "percent": 25, "due": "Week 1" },
+      { "label": "Design approved", "percent": 25, "due": "Week 2" },
+      { "label": "Test version live", "percent": 25, "due": "Week 8" },
+      { "label": "Launch", "percent": 25, "due": "Week 10" }
+    ],
+    "note": "Prices are in US dollars. Hosting and email service fees are paid by you directly to the providers."
+  },
+  "assumptions": [
+    "Two teachers give us an hour a week during design and testing.",
+    "Harbor Yoga provides the class list and the studio details in week 1.",
+    "One person at Harbor Yoga approves each stage."
+  ],
+  "terms": [
+    { "title": "Ownership", "text": "Harbor Yoga owns the code and the content of the app after the final payment." }
+  ],
+  "acceptance": {
+    "signers": [
+      { "party": "Nimbus Lane Labs", "name": "Sam Okoye" },
+      { "party": "Harbor Yoga Co-op", "name": "Lena Ortiz" }
+    ]
+  }
+}

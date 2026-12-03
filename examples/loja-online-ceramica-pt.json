@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "theme": "tech",
+  "paper": "a4",
+  "lang": "pt-PT",
+  "business": {
+    "name": "Oficina Digital Minho",
+    "tagline": "Sites e lojas online para pequenos negócios",
+    "contact": "Inês Carvalho",
+    "email": "ines@oficinadigital.example.com",
+    "phone": "+351 912 345 678",
+    "website": "oficinadigital.example.com",
+    "address": "Rua das Flores 10\n4700-000 Braga"
+  },
+  "client": { "name": "Cerâmica da Ribeira", "contact": "Joaquim Ferreira", "email": "joaquim@ceramicaribeira.example.com" },
+  "title": "Loja online para a Cerâmica da Ribeira",
+  "reference": "ODM-2026-33",
+  "date": "2026-12-01",
+  "validUntil": "2027-01-15",
+  "summary": "A Cerâmica da Ribeira vende peças feitas à mão na oficina e em duas feiras por ano. Quer vender também pela internet, para todo o país, sem perder o carácter de cada peça.\n\nVamos criar uma loja online simples, com fotografias grandes, pagamento seguro e envio com preço claro. Pode escolher a versão Base ou a Completa, que acrescenta peças únicas e um blogue.",
+  "goals": [
+    "Mostrar cada peça com fotografias grandes e descrição própria.",
+    "Receber encomendas e pagamentos sem trabalho manual.",
+    "Atualizar o catálogo sozinho, sem ajuda técnica."
+  ],
+  "scope": {
+    "in": [
+      "Desenho e construção da loja online",
+      "Até 60 produtos inseridos por nós",
+      "Pagamento com cartão e MB WAY",
+      "Cálculo de portes por zona",
+      "Formação de duas horas para a sua equipa"
+    ],
+    "out": [
+      "Fotografia dos produtos",
+      "Escrita dos textos das peças",
+      "Custos de alojamento e das taxas de pagamento"
+    ]
+  },
+  "deliverables": [
+    { "name": "Loja online", "description": "Funciona em telemóvel e computador." },
+    { "name": "Painel de gestão", "description": "Para atualizar produtos, preços e encomendas." },
+    { "name": "Guia de utilização", "description": "Um documento curto, com imagens." },
+    { "name": "Sessão de formação", "description": "Duas horas com a sua equipa, gravada." }
+  ],
+  "timeline": [
+    { "phase": "Desenho", "duration": "Semanas 1 e 2", "description": "Páginas e percurso de compra, revistos consigo.", "milestone": "Desenho aprovado" },
+    { "phase": "Construção", "duration": "Semanas 3 a 5", "description": "Loja, pagamentos e portes." },
+    { "phase": "Conteúdos e testes", "duration": "Semanas 6 e 7", "description": "Inserção dos produtos e encomendas de teste." },
+    { "phase": "Lançamento", "duration": "Semana 8", "description": "Publicação e formação.", "milestone": "Loja no ar" }
+  ],
+  "pricing": {
+    "currency": "EUR",
+    "options": [
+      {
+        "id": "base",
+        "name": "Base",
+        "summary": "A loja essencial, pronta a vender.",
+        "includes": ["Loja online", "Pagamento com cartão e MB WAY", "Portes por zona", "Formação de duas horas"],
+        "items": [
+          { "description": "Desenho da loja", "quantity": 3, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Construção e pagamentos", "quantity": 6, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Inserção de produtos e testes", "quantity": 2, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Lançamento e formação", "quantity": 1, "unit": "dia", "unitPrice": 45000 }
+        ]
+      },
+      {
+        "id": "completa",
+        "name": "Completa",
+        "summary": "Acrescenta peças únicas e um blogue.",
+        "recommended": true,
+        "includes": ["Loja online", "Pagamento com cartão e MB WAY", "Portes por zona", "Formação de duas horas", "Peças únicas (vendidas uma vez)", "Blogue"],
+        "items": [
+          { "description": "Desenho da loja", "quantity": 3, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Construção e pagamentos", "quantity": 6, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Peças únicas", "quantity": 2, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Blogue", "quantity": 2, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Inserção de produtos e testes", "quantity": 2, "unit": "dias", "unitPrice": 45000 },
+          { "description": "Lançamento e formação", "quantity": 1, "unit": "dia", "unitPrice": 45000 }
+        ]
+      }
+    ],
+    "extras": [
+      { "id": "ingles", "name": "Versão em inglês", "description": "Tradução dos textos não incluída.", "price": 60000 },
+      { "id": "suporte", "name": "Três meses de suporte", "price": 54000 }
+    ],
+    "taxes": [{ "label": "IVA", "rate": 23 }],
+    "schedule": [
+      { "label": "Adjudicação", "percent": 40, "due": "Ao aceitar" },
+      { "label": "Loja em teste", "percent": 40, "due": "Semana 6" },
+      { "label": "Lançamento", "percent": 20, "due": "Semana 8" }
+    ],
+    "note": "Os valores estão em euros."
+  },
+  "assumptions": [
+    "A Cerâmica da Ribeira entrega as fotografias e os textos até ao fim da semana 5.",
+    "Uma pessoa da Cerâmica aprova cada fase.",
+    "A conta de pagamentos é aberta pela Cerâmica, com a nossa ajuda."
+  ],
+  "terms": [
+    { "title": "Propriedade", "text": "A Cerâmica da Ribeira é dona da loja e dos conteúdos depois do último pagamento." }
+  ],
+  "acceptance": {
+    "text": "Para aceitar, marque uma opção, assine abaixo e envie-nos uma cópia.",
+    "signers": [
+      { "party": "Oficina Digital Minho", "name": "Inês Carvalho" },
+      { "party": "Cerâmica da Ribeira", "name": "Joaquim Ferreira" }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "proposal-md",
+  "displayName": "Proposal",
+  "version": "0.1.0",
+  "description": "Describe the job, get a client proposal with scope, timeline and pricing that is ready to send. Multi-page proposal, one-page summary and an interactive web version, with five themes. Install: /plugin marketplace add isatimur/proposal-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/proposal-md/",
+  "repository": "https://github.com/isatimur/proposal-md",
+  "license": "MIT",
+  "keywords": ["proposal", "quote", "pricing", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

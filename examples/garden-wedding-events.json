@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "theme": "elegant",
+  "paper": "a4",
+  "lang": "en-IE",
+  "business": {
+    "name": "Olive & Ivy Events",
+    "tagline": "Weddings and gatherings, planned with care",
+    "contact": "Aoife Brennan",
+    "email": "aoife@oliveandivy.example.com",
+    "phone": "+353 85 555 0147",
+    "website": "oliveandivy.example.com"
+  },
+  "client": { "name": "Priya and Daniel", "contact": "Priya Nair" },
+  "title": "A garden wedding in June",
+  "reference": "OI-2026-18",
+  "date": "2026-11-28",
+  "validUntil": "2027-01-31",
+  "summary": "You are planning a wedding for sixty guests in a private garden on Saturday 12 June 2027. You want the day to feel relaxed, warm and a little wild, and you do not want to chase suppliers.\n\nWe will plan the day with you, find and manage the suppliers and run the day itself. You choose between two levels of help.",
+  "goals": [
+    "A calm, unhurried day for you and your guests.",
+    "One point of contact for every supplier.",
+    "A schedule that works hour by hour."
+  ],
+  "scope": {
+    "in": [
+      "A planning meeting every month until the wedding",
+      "Supplier search, quotes and bookings in your name",
+      "A written plan for the day, shared with all suppliers",
+      "A planner on site from set-up to the last dance"
+    ],
+    "out": [
+      "Supplier fees (flowers, catering, music and so on)",
+      "Venue hire",
+      "Accommodation and travel"
+    ]
+  },
+  "deliverables": [
+    { "name": "Planning file", "description": "Budget, supplier list, guest plan and timeline, in one shared folder." },
+    { "name": "Day-of schedule", "description": "A minute-by-minute plan for you and every supplier." },
+    { "name": "Styling plan", "description": "Colours, flowers, tables and lighting, with images." }
+  ],
+  "timeline": [
+    { "phase": "Vision and budget", "duration": "December", "description": "We meet, listen and set a budget.", "milestone": "Plan signed off" },
+    { "phase": "Suppliers", "duration": "January to March", "description": "Quotes, tastings and bookings." },
+    { "phase": "Details", "duration": "April to May", "description": "Styling, music, seating and the written schedule." },
+    { "phase": "The wedding", "duration": "12 June 2027", "description": "We are on site from set-up to close." }
+  ],
+  "pricing": {
+    "currency": "EUR",
+    "options": [
+      {
+        "id": "essentials",
+        "name": "Essentials",
+        "summary": "Planning and a coordinator on the day.",
+        "includes": ["Planning file", "Supplier search and bookings", "Day-of schedule", "Coordinator on the day"],
+        "items": [
+          { "description": "Planning and supplier management", "unitPrice": 180000 },
+          { "description": "Day-of coordination, up to 10 hours", "unitPrice": 90000 }
+        ]
+      },
+      {
+        "id": "signature",
+        "name": "Signature",
+        "summary": "Full planning, styling and a team on the day.",
+        "recommended": true,
+        "includes": ["Planning file", "Supplier search and bookings", "Day-of schedule", "Coordinator on the day", "Styling plan", "Two assistants on the day"],
+        "items": [
+          { "description": "Planning and supplier management", "unitPrice": 180000 },
+          { "description": "Styling plan and on-site styling", "unitPrice": 120000 },
+          { "description": "Day-of coordination, up to 12 hours", "unitPrice": 110000 },
+          { "description": "Two assistants, up to 12 hours", "unitPrice": 60000 }
+        ]
+      }
+    ],
+    "extras": [
+      { "id": "rehearsal", "name": "Rehearsal dinner planning", "price": 45000 },
+      { "id": "brunch", "name": "Farewell brunch the next day", "price": 38000 }
+    ],
+    "schedule": [
+      { "label": "Deposit", "percent": 30, "due": "On signing" },
+      { "label": "Second payment", "percent": 50, "due": "1 March 2027" },
+      { "label": "Final payment", "percent": 20, "due": "1 June 2027" }
+    ],
+    "note": "Prices are in euros and are our fees only. Supplier fees are paid to the suppliers."
+  },
+  "assumptions": [
+    "The garden owner agrees to the date and the number of guests.",
+    "You reply to supplier questions within a week.",
+    "Guest numbers are final four weeks before the wedding."
+  ],
+  "acceptance": {
+    "signers": [
+      { "party": "Olive & Ivy Events", "name": "Aoife Brennan" },
+      { "party": "Priya and Daniel" }
+    ]
+  }
+}

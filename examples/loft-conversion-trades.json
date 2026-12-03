@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "theme": "trades",
+  "paper": "a4",
+  "lang": "en-GB",
+  "business": {
+    "name": "Burrow Building Co.",
+    "tagline": "Lofts, extensions and repairs",
+    "contact": "Dai Burrow",
+    "email": "dai@burrowbuilding.example.com",
+    "phone": "+44 7700 900342",
+    "address": "Unit 4, Quarry Yard\nCardiff CF10 0AA"
+  },
+  "client": { "name": "Mr and Mrs Okafor", "contact": "Ngozi Okafor", "address": "27 Heol Fach\nCardiff CF11 0AA" },
+  "title": "Loft conversion at 27 Heol Fach",
+  "reference": "BB-2211",
+  "date": "2026-11-20",
+  "validUntil": "2026-12-31",
+  "summary": "You want a bedroom and a small shower room in the loft of your terraced house. We have measured the roof space and agreed the plan with you on site.\n\nThis proposal gives you two ways to do it. Both include the structure, the stairs and the fit-out. The Premium option adds a dormer window at the back, which gives you full head height across the room.",
+  "goals": [
+    "A double bedroom and a shower room in the loft.",
+    "A safe, fixed staircase from the first floor.",
+    "A finished room, ready to decorate."
+  ],
+  "scope": {
+    "in": [
+      "Steel and timber structure, floor and roof insulation",
+      "Rooflights (Standard) or a rear dormer (Premium)",
+      "Staircase, doors and fire-rated lining",
+      "Electrics, heating extension and plumbing for the shower room",
+      "Plastering and making good"
+    ],
+    "out": [
+      "Decorating and flooring",
+      "Furniture and fitted wardrobes",
+      "Planning and building control fees"
+    ]
+  },
+  "deliverables": [
+    { "name": "Structure and roof", "description": "Steelwork, floor, roof insulation and weatherproofing." },
+    { "name": "Stairs and doors", "description": "A new staircase and fire-rated doors." },
+    { "name": "Services", "description": "Electrics, radiator and shower room plumbing." },
+    { "name": "Finish", "description": "Plastered walls and ceilings, ready to decorate." }
+  ],
+  "timeline": [
+    { "phase": "Set-up and scaffold", "duration": "Week 1", "description": "Scaffold, protection for the stairwell and the roof opening." },
+    { "phase": "Structure", "duration": "Weeks 2 to 4", "description": "Steel, floor and roof work.", "milestone": "Weathertight" },
+    { "phase": "First fix", "duration": "Weeks 5 to 6", "description": "Electrics, plumbing, stairs and insulation." },
+    { "phase": "Plaster and second fix", "duration": "Weeks 7 to 9", "description": "Plastering, fittings and testing.", "milestone": "Handover" }
+  ],
+  "pricing": {
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "summary": "Rooflights and a fixed staircase.",
+        "includes": ["Structure and roof insulation", "Rooflights", "Staircase and doors", "Electrics and plumbing", "Plastering"],
+        "items": [
+          { "description": "Scaffold and site set-up", "unitPrice": 180000 },
+          { "description": "Structure, floor and roof insulation", "unitPrice": 1450000 },
+          { "description": "Rooflights, fitted", "quantity": 3, "unit": "units", "unitPrice": 65000 },
+          { "description": "Staircase and fire doors", "unitPrice": 420000 },
+          { "description": "Electrics, heating and shower room plumbing", "unitPrice": 880000 },
+          { "description": "Plastering and making good", "unitPrice": 560000 }
+        ]
+      },
+      {
+        "id": "premium",
+        "name": "Premium",
+        "summary": "A rear dormer for full head height.",
+        "recommended": true,
+        "includes": ["Structure and roof insulation", "Rear dormer window", "Staircase and doors", "Electrics and plumbing", "Plastering"],
+        "items": [
+          { "description": "Scaffold and site set-up", "unitPrice": 220000 },
+          { "description": "Structure, floor and roof insulation", "unitPrice": 1450000 },
+          { "description": "Rear dormer, built and fitted", "unitPrice": 1650000 },
+          { "description": "Staircase and fire doors", "unitPrice": 420000 },
+          { "description": "Electrics, heating and shower room plumbing", "unitPrice": 880000 },
+          { "description": "Plastering and making good", "unitPrice": 640000 }
+        ]
+      }
+    ],
+    "extras": [
+      { "id": "spots", "name": "LED downlights throughout", "price": 48000 },
+      { "id": "heated-rail", "name": "Heated towel rail", "price": 32000 }
+    ],
+    "taxes": [{ "label": "VAT", "rate": 20 }],
+    "schedule": [
+      { "label": "On signing", "percent": 20, "due": "When you accept" },
+      { "label": "Structure complete", "percent": 30, "due": "End of week 4" },
+      { "label": "First fix complete", "percent": 30, "due": "End of week 6" },
+      { "label": "On handover", "percent": 20, "due": "End of week 9" }
+    ],
+    "note": "Prices include materials and labour. They do not include planning or building control fees."
+  },
+  "assumptions": [
+    "The roof timbers are sound once opened up. If they are not, we tell you the cost before we go on.",
+    "We can park a skip outside the house for the length of the job.",
+    "You choose the shower and the tiles before week 5."
+  ],
+  "acceptance": {
+    "text": "Tick the option you want, sign below and send us a copy.",
+    "signers": [
+      { "party": "Burrow Building Co.", "name": "Dai Burrow" },
+      { "party": "Mr and Mrs Okafor" }
+    ]
+  }
+}

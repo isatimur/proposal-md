@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal · Describe the job, get a client proposal with scope, timeline and pricing that is ready to send.</title>
+<meta name="description" content="Describe the job, get a client proposal with scope, timeline and pricing that is ready to send. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/proposal-md/">
+<meta name="theme-color" content="#14171a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Proposal">
+<meta property="og:description" content="Describe the job, get a client proposal with scope, timeline and pricing that is ready to send.">
+<meta property="og:url" content="https://isatimur.github.io/proposal-md/">
+<meta property="og:image" content="https://isatimur.github.io/proposal-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Proposal: Describe the job, get a client proposal with scope, timeline and pricing that is ready to send.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="proposal-md home"><span class="mark" aria-hidden="true"></span>proposal-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#outputs">Outputs</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/proposal-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>Describe the job. Get a proposal <em>ready to send.</em></h1>
+        <p class="lede">Describe the job, get a client proposal with scope, timeline and pricing that is ready to send. Your agent writes it. The engine does the sums.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/brand-refresh-studio-web.html">Try the options selector</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/proposal-md</code></p>
+      </div>
+      <div class="hero-art" aria-label="Three real proposal pages">
+        <a class="sheet s1" href="examples/loft-conversion-trades-proposal.html"><img src="shots/trades-cover.jpg" width="1270" height="1796" alt="Trades theme cover: a charcoal page with yellow hazard stripes and a condensed headline"></a>
+        <a class="sheet s2" href="examples/brand-refresh-studio-proposal.html"><img src="shots/studio-price.jpg" width="1270" height="1796" alt="Studio theme pricing page: three option cards and a comparison table with a recommended column"></a>
+        <a class="sheet s3" href="examples/ops-review-consultancy-proposal.html"><img src="shots/consultancy-cover.jpg" width="1270" height="1796" alt="Consultancy theme cover: a navy block with a serif title and a brass rule"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="outputs" class="outputs" aria-labelledby="outputs-title">
+    <div class="wrap">
+      <p class="eyebrow">One JSON file, three outputs</p>
+      <h2 id="outputs-title">The long one, the short one, and the one the client plays with.</h2>
+      <div class="out-grid">
+        <article>
+          <a href="examples/brand-refresh-studio-proposal.html"><img src="shots/studio-body.jpg" width="1270" height="1796" loading="lazy" alt="A proposal page in the studio theme with summary, goals, scope and deliverables"></a>
+          <h3>Proposal</h3>
+          <p>A multi-page, print-ready document. Cover, contents with page numbers, scope, timeline, pricing with an options comparison table, payment schedule, acceptance.</p>
+        </article>
+        <article>
+          <a href="examples/loft-conversion-trades-summary.html"><img src="shots/trades-summary.jpg" width="1270" height="1796" loading="lazy" alt="The one-page summary in the trades theme: summary, scope, timeline and a price panel"></a>
+          <h3>One-page summary</h3>
+          <p>The whole proposal on one sheet. For the client who wants the short version first.</p>
+        </article>
+        <article>
+          <a href="examples/booking-app-tech-web.html"><img class="wide" src="shots/web-tech.jpg" width="1680" height="1260" loading="lazy" alt="The web version in the tech theme: option cards, extras to tick and a live total panel"></a>
+          <h3>Web version</h3>
+          <p>One page with an options selector. The client picks a package and ticks extras. Totals and payment amounts update at once. It runs the same code as the printed sums.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><div><h3>Tell your agent the job</h3><p>“Write a proposal for a loft conversion. Two options, VAT at 20 percent, pay in four stages.” The agent asks only for what is missing, and never guesses a price.</p></div></li>
+        <li><span class="n">2</span><div><h3>It writes and checks a JSON file</h3><p>Validation catches bad money, a payment schedule that does not add up to 100 percent, and every field the schema does not allow.</p></div></li>
+        <li><span class="n">3</span><div><h3>Pick a theme, open the files</h3><p>See three themes side by side, choose one, and get the proposal, the summary and the web page. Print them, save PDF, or send the link.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="trust" class="trust" aria-labelledby="trust-title">
+    <div class="wrap">
+      <h2 id="trust-title">It never invents what only you can say.</h2>
+      <ul class="rules">
+        <li><b>No made-up prices.</b> Every figure comes from you. The engine only adds them up.</li>
+        <li><b>No made-up law.</b> Terms appear only when you write them. The engine adds no clauses.</li>
+        <li><b>No made-up facts.</b> Nothing about your client, your work or your results unless you said it.</li>
+        <li><b>Exact money.</b> Whole cents and pence, never floating point. Payment stages always add up to the total.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="themes" class="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five typefaces.</h2>
+      <p class="section-lede">Each has its own cover, type and layout. Every image is real output from the engine. Open one to see the whole page.</p>
+      <div class="theme-grid">
+        <figure>
+          <a href="examples/brand-refresh-studio-proposal.html"><img src="shots/studio-cover.jpg" width="1270" height="1796" loading="lazy" alt="Design studio theme: a cobalt cover with a yellow circle and a large friendly headline"></a>
+          <figcaption><b>Design studio</b> Cobalt, one yellow dot, a big friendly grotesque.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/ops-review-consultancy-proposal.html"><img src="shots/consultancy-price.jpg" width="1270" height="1796" loading="lazy" alt="Consultancy theme pricing page: a navy table header, brass accents and serif headings"></a>
+          <figcaption><b>Consultancy navy</b> Serif headlines, a brass rule, navy table bands.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/loft-conversion-trades-proposal.html"><img src="shots/trades-price.jpg" width="1270" height="1796" loading="lazy" alt="Trades theme pricing page: heavy borders, yellow total row and condensed capital headings"></a>
+          <figcaption><b>Trades sturdy</b> Charcoal and safety yellow. Plain and dependable.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/booking-app-tech-proposal.html"><img src="shots/tech-cover.jpg" width="1290" height="1670" loading="lazy" alt="Tech agency theme cover: near-black with a faint grid and a mint glow"></a>
+          <figcaption><b>Tech agency</b> Near-black, mono labels, a mint glow.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/garden-wedding-events-proposal.html"><img src="shots/elegant-cover.jpg" width="1270" height="1796" loading="lazy" alt="Event planner theme cover: a framed ivory page with an italic serif title"></a>
+          <figcaption><b>Event planner elegant</b> A framed page, italic display type, hairlines.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="install-sec" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/proposal-md
+/plugin install proposal-md@proposal-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/proposal-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/proposal-md render job.json --format all --out-dir out</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six invented businesses and clients. Each opens as a proposal, a summary and a web page.</p>
+      <ul class="ex-list">
+        <li><b>A new look for Fernhill Bakehouse</b> <span>Design studio, three options, GBP</span> <a href="examples/brand-refresh-studio-proposal.html">Proposal</a> <a href="examples/brand-refresh-studio-summary.html">Summary</a> <a href="examples/brand-refresh-studio-web.html">Web</a></li>
+        <li><b>Depot operations review</b> <span>Consultancy, fixed price, discount, VAT</span> <a href="examples/ops-review-consultancy-proposal.html">Proposal</a> <a href="examples/ops-review-consultancy-summary.html">Summary</a> <a href="examples/ops-review-consultancy-web.html">Web</a></li>
+        <li><b>Loft conversion</b> <span>Trades, two options, four payment stages</span> <a href="examples/loft-conversion-trades-proposal.html">Proposal</a> <a href="examples/loft-conversion-trades-summary.html">Summary</a> <a href="examples/loft-conversion-trades-web.html">Web</a></li>
+        <li><b>A booking app for Harbor Yoga</b> <span>Tech agency, US Letter, USD</span> <a href="examples/booking-app-tech-proposal.html">Proposal</a> <a href="examples/booking-app-tech-summary.html">Summary</a> <a href="examples/booking-app-tech-web.html">Web</a></li>
+        <li><b>A garden wedding in June</b> <span>Event planner, two packages, EUR</span> <a href="examples/garden-wedding-events-proposal.html">Proposal</a> <a href="examples/garden-wedding-events-summary.html">Summary</a> <a href="examples/garden-wedding-events-web.html">Web</a></li>
+        <li><b>Loja online para a Cerâmica da Ribeira</b> <span>Em português, IVA a 23%</span> <a href="examples/loja-online-ceramica-pt-proposal.html">Proposta</a> <a href="examples/loja-online-ceramica-pt-summary.html">Resumo</a> <a href="examples/loja-online-ceramica-pt-web.html">Web</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="wordmark"><span class="mark" aria-hidden="true"></span>proposal-md</p>
+      <p>Open source under the MIT licence. <a href="https://github.com/isatimur/proposal-md">Source on GitHub</a>.</p>
+    </div>
+    <div>
+      <p class="foot-h">More agent skills</p>
+      <p><a href="https://github.com/isatimur/presentation-md">presentation-md</a> · <a href="https://github.com/isatimur/menu-md">menu-md</a> · <a href="https://github.com/isatimur/invoice-md">invoice-md</a> · <a href="https://github.com/isatimur/certificate-md">certificate-md</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

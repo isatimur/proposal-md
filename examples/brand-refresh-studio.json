@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "theme": "studio",
+  "paper": "a4",
+  "lang": "en",
+  "business": {
+    "name": "Marigold & Pine",
+    "tagline": "A small studio for brands that feel hand-made",
+    "contact": "Imogen Hale",
+    "email": "hello@marigoldpine.example.com",
+    "phone": "+44 7700 900123",
+    "website": "marigoldpine.example.com",
+    "address": "14 Wren Yard\nBristol BS1 0AA"
+  },
+  "client": { "name": "Fernhill Bakehouse", "contact": "Tomasz Wren", "email": "tomasz@fernhillbakehouse.example.com" },
+  "title": "A new look for Fernhill Bakehouse",
+  "reference": "MP-2026-041",
+  "date": "2026-12-01",
+  "validUntil": "2026-12-31",
+  "summary": "Fernhill Bakehouse is opening a second shop in January. You want a brand that looks as warm as your bread and works on a paper bag, a shop sign and a phone screen.\n\nWe will design the logo, the colours and the type, then show you how they work on the things you use every day. You choose how far we go: a starter kit, the full identity, or the full identity with the shop signs and packaging.",
+  "goals": [
+    "A logo that reads clearly on a paper bag and on a phone.",
+    "Colours and type that your team can use without a designer.",
+    "Signs and packaging ready for the January opening."
+  ],
+  "scope": {
+    "in": [
+      "Two rounds of changes on the logo",
+      "Colour palette and two typefaces, chosen with you",
+      "A short brand guide as a PDF",
+      "Files for print and for screens"
+    ],
+    "out": [
+      "Photography",
+      "Printing costs",
+      "Website design and build"
+    ]
+  },
+  "deliverables": [
+    { "name": "Logo set", "description": "Main logo, a small mark and a one-colour version, as vector and image files." },
+    { "name": "Brand guide", "description": "Colours, type and examples of use, in one PDF." },
+    { "name": "Shop sign and window design", "description": "Artwork for the new shop, ready to send to your sign maker." },
+    { "name": "Packaging set", "description": "Bag, box and sticker artwork." }
+  ],
+  "timeline": [
+    { "phase": "Listen and explore", "duration": "Week 1", "description": "A call, a look at your shops, and three directions on one page.", "milestone": "You pick a direction" },
+    { "phase": "Design the identity", "duration": "Weeks 2 to 3", "description": "We refine the logo, colours and type, and show them on real things." },
+    { "phase": "Guide and files", "duration": "Week 4", "description": "We write the brand guide and prepare all the files.", "milestone": "Final files sent" },
+    { "phase": "Signs and packaging", "duration": "Weeks 5 to 6", "description": "Only in the Full option." }
+  ],
+  "pricing": {
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "starter",
+        "name": "Starter",
+        "summary": "A clear logo and colours to start with.",
+        "includes": ["Logo set", "Colour palette and type", "Two rounds of changes"],
+        "items": [
+          { "description": "Discovery call and three directions", "unitPrice": 45000 },
+          { "description": "Logo design and files", "unitPrice": 90000 }
+        ]
+      },
+      {
+        "id": "identity",
+        "name": "Identity",
+        "summary": "The full brand, with a guide your team can use.",
+        "recommended": true,
+        "includes": ["Logo set", "Colour palette and type", "Two rounds of changes", "Brand guide (PDF)"],
+        "items": [
+          { "description": "Discovery call and three directions", "unitPrice": 45000 },
+          { "description": "Logo design and files", "unitPrice": 90000 },
+          { "description": "Colour, type and brand guide", "unitPrice": 120000 }
+        ]
+      },
+      {
+        "id": "full",
+        "name": "Full opening",
+        "summary": "The identity, plus signs and packaging for January.",
+        "includes": ["Logo set", "Colour palette and type", "Two rounds of changes", "Brand guide (PDF)", "Shop sign and window design", "Packaging set"],
+        "items": [
+          { "description": "Discovery call and three directions", "unitPrice": 45000 },
+          { "description": "Logo design and files", "unitPrice": 90000 },
+          { "description": "Colour, type and brand guide", "unitPrice": 120000 },
+          { "description": "Shop sign and window design", "unitPrice": 85000 },
+          { "description": "Packaging artwork", "unitPrice": 95000 }
+        ]
+      }
+    ],
+    "extras": [
+      { "id": "extra-round", "name": "One more round of changes", "price": 30000 },
+      { "id": "social", "name": "Social media templates", "description": "Six editable templates.", "price": 40000 }
+    ],
+    "schedule": [
+      { "label": "To start", "percent": 50, "due": "Before work begins" },
+      { "label": "On final files", "percent": 50, "due": "When we send the final files" }
+    ],
+    "note": "Prices are in pounds sterling. Printing and sign making are paid to your suppliers."
+  },
+  "assumptions": [
+    "You send feedback on each round within three working days.",
+    "One person at Fernhill gives final approval.",
+    "You hold the rights to the shop name."
+  ],
+  "terms": [
+    { "title": "Ownership", "text": "You own the final logo and brand files once the final payment is made." },
+    { "title": "Changes", "text": "Extra rounds of changes are priced as listed under optional extras." }
+  ],
+  "acceptance": {
+    "text": "To go ahead, tick one option, sign below and send a copy to hello@marigoldpine.example.com.",
+    "signers": [
+      { "party": "Marigold & Pine", "name": "Imogen Hale", "role": "Founder" },
+      { "party": "Fernhill Bakehouse", "name": "Tomasz Wren" }
+    ]
+  }
+}

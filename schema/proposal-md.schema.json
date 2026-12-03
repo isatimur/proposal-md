@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "title": "Proposal",
+  "description": "A client proposal: business, client, scope, timeline and pricing. Money is whole minor units (cents, pence). Payment schedule percentages must add up to 100.",
+  "type": "object",
+  "required": ["business", "client", "title", "date", "summary", "scope", "pricing"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "theme": { "enum": ["studio", "consultancy", "trades", "tech", "elegant"], "default": "consultancy" },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "default": "en", "description": "BCP 47 tag. Sets the fixed headings (en, pt, es, de, ar) and right-to-left for Arabic, Hebrew, Persian and Urdu." },
+    "locale": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "description": "Number and date format. Defaults to lang." },
+    "business": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "tagline": { "type": "string", "maxLength": 160 },
+        "contact": { "type": "string", "maxLength": 160 },
+        "email": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 160 },
+        "website": { "type": "string", "maxLength": 160 },
+        "address": { "type": "string", "maxLength": 200 },
+        "registration": { "type": "string", "maxLength": 160, "description": "Text the user gives, such as a company number. Never invented." }
+      }
+    },
+    "client": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "contact": { "type": "string", "maxLength": 160 },
+        "email": { "type": "string", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 160 },
+        "address": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "reference": { "type": "string", "maxLength": 40 },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "validUntil": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 1500, "description": "A blank line starts a paragraph." },
+    "goals": { "type": "array", "maxItems": 8, "items": { "type": "string", "minLength": 1, "maxLength": 200 } },
+    "scope": {
+      "type": "object",
+      "required": ["in"],
+      "additionalProperties": false,
+      "properties": {
+        "in": { "type": "array", "minItems": 1, "maxItems": 14, "items": { "type": "string", "minLength": 1, "maxLength": 200 } },
+        "out": { "type": "array", "maxItems": 14, "items": { "type": "string", "minLength": 1, "maxLength": 200 } }
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": { "name": { "type": "string", "minLength": 1, "maxLength": 80 }, "description": { "type": "string", "maxLength": 400 } }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["phase", "duration"],
+        "additionalProperties": false,
+        "properties": {
+          "phase": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "duration": { "type": "string", "minLength": 1, "maxLength": 40, "description": "Free text, such as \"Weeks 1 to 2\"." },
+          "description": { "type": "string", "maxLength": 400 },
+          "milestone": { "type": "string", "maxLength": 160 }
+        }
+      }
+    },
+    "pricing": {
+      "type": "object",
+      "required": ["currency"],
+      "additionalProperties": false,
+      "description": "Give exactly one of items (a fixed price) or options (packages to choose from).",
+      "properties": {
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217 code such as EUR, GBP, USD." },
+        "items": { "$ref": "#/$defs/items" },
+        "options": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "items"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 30 },
+              "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+              "summary": { "type": "string", "maxLength": 400 },
+              "recommended": { "type": "boolean", "description": "At most one option." },
+              "includes": { "type": "array", "maxItems": 12, "items": { "type": "string", "minLength": 1, "maxLength": 160 }, "description": "Feature lines for the comparison table." },
+              "items": { "$ref": "#/$defs/items" }
+            }
+          }
+        },
+        "extras": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "price"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 30 },
+              "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+              "description": { "type": "string", "maxLength": 160 },
+              "price": { "type": "integer", "minimum": 0, "maximum": 1000000000000, "description": "Minor units." }
+            }
+          }
+        },
+        "discount": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Give exactly one of percent or amount.",
+          "properties": {
+            "label": { "type": "string", "maxLength": 60 },
+            "percent": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 },
+            "amount": { "type": "integer", "exclusiveMinimum": 0, "maximum": 1000000000000 }
+          }
+        },
+        "taxes": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["label", "rate"],
+            "additionalProperties": false,
+            "properties": { "label": { "type": "string", "minLength": 1, "maxLength": 60 }, "rate": { "type": "number", "minimum": 0, "maximum": 100 } }
+          }
+        },
+        "schedule": {
+          "type": "array",
+          "maxItems": 8,
+          "description": "Payment stages. The percentages must add up to 100.",
+          "items": {
+            "type": "object",
+            "required": ["label", "percent"],
+            "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+              "percent": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 },
+              "due": { "type": "string", "maxLength": 60 }
+            }
+          }
+        },
+        "note": { "type": "string", "maxLength": 1200 }
+      }
+    },
+    "assumptions": { "type": "array", "maxItems": 12, "items": { "type": "string", "minLength": 1, "maxLength": 400 } },
+    "terms": {
+      "type": "array",
+      "maxItems": 10,
+      "description": "Only terms the user wrote. The engine adds none.",
+      "items": {
+        "type": "object",
+        "required": ["title", "text"],
+        "additionalProperties": false,
+        "properties": { "title": { "type": "string", "minLength": 1, "maxLength": 80 }, "text": { "type": "string", "minLength": 1, "maxLength": 1200 } }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "maxLength": 1200 },
+        "signers": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["party"],
+            "additionalProperties": false,
+            "properties": { "party": { "type": "string", "minLength": 1, "maxLength": 80 }, "name": { "type": "string", "maxLength": 80 }, "role": { "type": "string", "maxLength": 80 } }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 14,
+      "items": {
+        "type": "object",
+        "required": ["description", "unitPrice"],
+        "additionalProperties": false,
+        "properties": {
+          "description": { "type": "string", "minLength": 1, "maxLength": 160 },
+          "quantity": { "type": "number", "exclusiveMinimum": 0, "maximum": 100000, "default": 1, "description": "At most 3 decimals." },
+          "unit": { "type": "string", "maxLength": 20 },
+          "unitPrice": { "type": "integer", "minimum": 0, "maximum": 1000000000000, "description": "Minor units (cents, pence)." }
+        }
+      }
+    }
+  }
+}

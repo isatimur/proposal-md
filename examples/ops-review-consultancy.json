@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/proposal-md/main/schema/proposal-md.schema.json",
+  "theme": "consultancy",
+  "paper": "a4",
+  "lang": "en-GB",
+  "business": {
+    "name": "Alder & Finch Advisory",
+    "tagline": "Operations advice for growing firms",
+    "contact": "Rhys Alder",
+    "email": "rhys@alderfinch.example.com",
+    "phone": "+44 7700 900231",
+    "website": "alderfinch.example.com",
+    "address": "3 Mill Lane\nLeeds LS1 0AA",
+    "registration": "Registered in England, company no. 00000000"
+  },
+  "client": { "name": "Calder Valley Logistics", "contact": "Marta Nowak, Operations Director", "email": "marta@caldervalley.example.com" },
+  "title": "Depot operations review",
+  "reference": "AF-0147",
+  "date": "2026-11-26",
+  "validUntil": "2027-01-15",
+  "summary": "Calder Valley Logistics runs three depots. Orders have grown by a third in two years, and late deliveries have grown with them. You asked us to find out why, and what to change first.\n\nWe will spend time in each depot, study your shipping data and report what we find. We will then lead a workshop with your managers so that the first changes start the same week.",
+  "goals": [
+    "Find the main causes of late deliveries in all three depots.",
+    "Agree a short list of changes, in order of effect and effort.",
+    "Leave your managers with a plan they own."
+  ],
+  "scope": {
+    "in": [
+      "Two days of observation in each depot",
+      "A review of twelve months of shipping data",
+      "Interviews with depot managers and team leads",
+      "A written report and a half-day findings workshop",
+      "A follow-up check three months later"
+    ],
+    "out": [
+      "Changes to your warehouse software",
+      "Hiring or staffing decisions",
+      "Carrier contract negotiation"
+    ]
+  },
+  "deliverables": [
+    { "name": "Findings report", "description": "Causes of late deliveries, with the data behind each one." },
+    { "name": "Priority list", "description": "Proposed changes ranked by effect and effort." },
+    { "name": "Workshop pack", "description": "Slides and notes from the findings workshop." },
+    { "name": "Follow-up note", "description": "What changed, what did not, and what to do next." }
+  ],
+  "timeline": [
+    { "phase": "Data and planning", "duration": "Weeks 1 to 2", "description": "We receive your data, agree the interview list and book the depot days." },
+    { "phase": "Depot visits", "duration": "Weeks 3 to 5", "description": "Two days in each depot, with interviews.", "milestone": "Visits complete" },
+    { "phase": "Analysis and report", "duration": "Weeks 6 to 7", "description": "We analyse the data and write the report." },
+    { "phase": "Findings workshop", "duration": "Week 8", "description": "Half a day with your managers.", "milestone": "Priority list agreed" },
+    { "phase": "Follow-up check", "duration": "Week 20", "description": "A short visit and a written note." }
+  ],
+  "pricing": {
+    "currency": "GBP",
+    "items": [
+      { "description": "On-site days: observation and interviews", "quantity": 6, "unit": "days", "unitPrice": 80000 },
+      { "description": "Data analysis and report writing", "quantity": 6, "unit": "days", "unitPrice": 80000 },
+      { "description": "Findings workshop, half day", "quantity": 0.5, "unit": "day", "unitPrice": 80000 },
+      { "description": "Follow-up check at three months", "quantity": 1, "unitPrice": 70000 }
+    ],
+    "discount": { "label": "Repeat client discount", "percent": 5 },
+    "taxes": [{ "label": "VAT", "rate": 20 }],
+    "schedule": [
+      { "label": "On signing", "percent": 40, "due": "When you accept" },
+      { "label": "On the findings report", "percent": 40, "due": "Week 7" },
+      { "label": "On the follow-up note", "percent": 20, "due": "Week 20" }
+    ],
+    "note": "Travel within Yorkshire is included. Travel outside Yorkshire is billed at cost with receipts."
+  },
+  "assumptions": [
+    "Your team gives us read access to the shipping data in week 1.",
+    "Each depot manager can give us two hours for an interview.",
+    "One person at Calder Valley is our single point of contact."
+  ],
+  "terms": [
+    { "title": "Confidentiality", "text": "We treat your data and your staff interviews as confidential and share them with no one outside this project." },
+    { "title": "Changes to scope", "text": "We agree any work beyond this scope in writing, with a price, before it starts." }
+  ],
+  "acceptance": {
+    "signers": [
+      { "party": "Alder & Finch Advisory", "name": "Rhys Alder", "role": "Partner" },
+      { "party": "Calder Valley Logistics", "name": "Marta Nowak", "role": "Operations Director" }
+    ]
+  }
+}

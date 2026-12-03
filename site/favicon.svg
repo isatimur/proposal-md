@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>proposal-md</title>
+  <rect x="12" y="6" width="40" height="52" rx="3" fill="#14171a"/>
+  <rect x="20" y="17" width="24" height="5" fill="#d8431c"/>
+  <path d="M20 30h24M20 38h24M20 46h14" stroke="#f1eee7" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

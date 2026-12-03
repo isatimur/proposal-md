@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Proposal",
+      "description": "Describe the job, get a client proposal with scope, timeline and pricing that is ready to send.",
+      "skills": ["proposal-md"]
+    }
+  ]
+}

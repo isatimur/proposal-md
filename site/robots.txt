@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isatimur.github.io/proposal-md/sitemap.xml

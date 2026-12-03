@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "proposal-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Describe the job, get a client proposal with scope, timeline and pricing that is ready to send. Install via /plugin marketplace add isatimur/proposal-md or npx skills add isatimur/proposal-md.",
+  "plugins": [
+    {
+      "name": "proposal-md",
+      "source": "./",
+      "description": "proposal-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/proposal-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}
